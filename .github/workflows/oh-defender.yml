@@ -28,7 +28,7 @@ jobs:
           # `forge install` at scan time would not: that re-resolves from the
           # network and can pick up something the PR never pinned.
           submodules: recursive
-      - uses: ObraHaus/obrahaus-defender/ci/scan-action@2b46e3dcc1608af186dcbf167b2ac5d59eb5b0cd # develop: PR #122 AI-review timeout/progress repair
+      - uses: ObraHaus/obrahaus-defender/ci/scan-action@f81d1fc549aab9726d58fd7af57e7444e0cbf280 # v1.11.9
         with:
           defender-api-url: ${{ secrets.DEFENDER_API_URL }}
           defender-api-key: ${{ secrets.DEFENDER_API_KEY }}
